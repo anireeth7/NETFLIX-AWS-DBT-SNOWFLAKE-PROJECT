@@ -3,7 +3,7 @@ aws_dbt_snowflake_project:
     dev:
       account: NTICWNY-KWC84649
       database: AIRBNB
-      password: Newjerseynothing17
+      password: " "
       role: ACCOUNTADMIN
       schema: dbt_schema
       threads: 1
@@ -17,7 +17,7 @@ netflix:
     dev:
       account: NTICWNY-KWC84649
       database: MOVIELENS
-      password: dbtPassword123
+      password: " "
       role: TRANSFORM
       schema: DEV
       threads: 1
